@@ -1,47 +1,92 @@
-import json
-from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
+"""Loopback-only simulation server. WebSocket messages invalidate stale views."""
+
+import asyncio
 from pathlib import Path
 
+from aiohttp import web
+
 from backend.raen.api import dispatch, storage
+from backend.raen.shift import shift
 
-ASSETS = {
-    "/" + p.relative_to("web").as_posix()
-    for p in Path("web").rglob("*")
-    if p.is_file() and p.suffix in {".css", ".js", ".pbf", ".html", ".txt"}
-}
+ROOT = Path(__file__).parent / "web"
 
 
-class Web(SimpleHTTPRequestHandler):
-    def do_GET(self):
-        if self.path.startswith("/api/"):
-            return self.respond("")
-        if self.path.split("?")[0] not in ASSETS | {"/"}:
-            return self.send_error(404)
-        super().do_GET()
+def build():
+    app = web.Application(client_max_size=2048)
+    peers = set()
+    last = -1
 
-    def do_POST(self):
-        if self.headers.get_content_type() != "application/json":
-            return self.send_error(415)
-        size = int(self.headers.get("Content-Length", 0))
-        if not 0 < size <= 1024:
-            return self.send_error(400)
-        self.respond(self.rfile.read(size))
+    async def notify(version):
+        nonlocal last
+        if version <= last:
+            return
+        last = version
+        await asyncio.gather(
+            *(p.send_str(str(last)) for p in list(peers)), return_exceptions=True
+        )
 
-    def respond(self, body):
-        status, payload = dispatch(self.command, self.path, body)
-        output = json.dumps(payload).encode()
-        self.send_response(status)
-        self.send_header("Content-Type", "application/json")
-        self.send_header("Cache-Control", "no-store")
-        self.end_headers()
-        self.wfile.write(output)
+    async def updates(request):
+        if request.headers.get("Origin") != "http://" + request.host:
+            raise web.HTTPForbidden()
+        ws = web.WebSocketResponse(heartbeat=20)
+        await ws.prepare(request)
+        peers.add(ws)
+        try:
+            await ws.send_str(str(last))
+            async for _ in ws:
+                pass
+        finally:
+            peers.discard(ws)
+        return ws
+
+    async def api(request):
+        if request.method == "POST" and request.content_type != "application/json":
+            raise web.HTTPUnsupportedMediaType()
+        status, result = await asyncio.to_thread(
+            dispatch, request.method, request.path, await request.read()
+        )
+        if "revision" in result:
+            await notify(result["revision"])
+        return web.json_response(
+            result, status=status, headers={"Cache-Control": "no-store"}
+        )
+
+    async def sweep():
+        while True:
+            await asyncio.sleep(2)
+            state = await asyncio.to_thread(storage().read_shift)
+            if state and any(b["status"] == "held" for b in state["bookings"].values()):
+                _, result = await asyncio.to_thread(shift, storage())
+                if "revision" in result:
+                    await notify(result["revision"])
+
+    async def lifespan(app):
+        storage()
+        task = asyncio.create_task(sweep())
+        yield
+        task.cancel()
+        await asyncio.gather(task, return_exceptions=True)
+        for ws in list(peers):
+            await ws.close()
+
+    app.cleanup_ctx.append(lifespan)
+    app.router.add_get("/updates", updates)
+    app.router.add_route("*", "/api/{name}", api)
+
+    async def file(request):
+        path = request.path.lstrip("/") or "index.html"
+        target = (ROOT / path).resolve()
+        if (
+            not target.is_relative_to(ROOT)
+            or target.suffix not in {".css", ".js", ".html", ".pbf", ".txt"}
+            or not target.is_file()
+        ):
+            raise web.HTTPNotFound()
+        return web.FileResponse(target, headers={"Cache-Control": "no-cache"})
+
+    app.router.add_get("/{path:.*}", file)
+    return app
 
 
 if __name__ == "__main__":
-    storage()
-
-    def web(*args):
-        return Web(*args, directory=str(Path(__file__).parent / "web"))
-
-    print("RAEN http://127.0.0.1:8787", flush=True)
-    ThreadingHTTPServer(("127.0.0.1", 8787), web).serve_forever()
+    web.run_app(build(), host="127.0.0.1", port=8787)

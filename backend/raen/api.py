@@ -5,6 +5,7 @@ from functools import cache
 
 from .engine import scenario
 from .replay import replay
+from .shift import shift
 from .store import Dynamo, Local
 
 
@@ -20,6 +21,16 @@ def storage():
 
 
 def dispatch(method, path, body=""):
+    if path == "/api/shift" and method in ("GET", "POST"):
+        try:
+            cmd = json.loads(body) if method == "POST" else None
+            if method == "POST" and not isinstance(cmd, dict):
+                raise ValueError()
+            return shift(storage(), cmd)
+        except ValueError as exc:
+            return 400, {"error": str(exc) or "Invalid shift request."}
+        except (KeyError, TypeError):
+            return 400, {"error": "Invalid shift request."}
     if (method, path) == ("GET", "/api/scenario"):
         return 200, {**scenario(), "store": type(storage()).__name__}
     if (method, path) == ("POST", "/api/replay"):

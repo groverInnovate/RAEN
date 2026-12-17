@@ -25,12 +25,22 @@ Resources:
       Policies:
         - Statement:
             - Effect: Allow
-              Action: dynamodb:PutItem
+              Action: [dynamodb:PutItem, dynamodb:GetItem]
               Resource: !GetAtt Claims.Arn
       Environment:
         Variables:
           RAEN_TABLE: !Ref Claims
       Events:
+        ShiftRead:
+          Type: HttpApi
+          Properties:
+            Path: /api/shift
+            Method: GET
+        ShiftUpdate:
+          Type: HttpApi
+          Properties:
+            Path: /api/shift
+            Method: POST
         Scenario:
           Type: HttpApi
           Properties:
