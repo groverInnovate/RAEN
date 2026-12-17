@@ -1,66 +1,125 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>RAEN · Dispatch simulator</title>
-<link rel="icon" href="data:,"><link rel="stylesheet" href="/style.css">
-<link rel="stylesheet" href="/vendor/maplibre-gl.css">
-<link rel="stylesheet" href="/city.css">
-<script defer src="/vendor/maplibre-gl.js"></script>
-<script defer src="/city.js"></script>
-<script defer src="/app.js"></script>
-</head>
-<body>
-<header><div class="wrap bar">
-<strong><svg width="36" height="34" viewBox="0 0 36 34" fill="none" stroke="currentColor" stroke-width="5"><path d="M2 20L18 4l16 16M7 30l11-11 11 11"/></svg> RAEN</strong>
-<span class="tag">Winter rescue</span><nav><button id="cityTab" aria-pressed="true">City replay</button><button id="labTab" aria-pressed="false">Algorithm lab</button></nav><span class="status" id="status">Connecting…</span>
-</div></header>
-<main class="wrap">
-<div id="city">
-<div class="intro"><div><small>DELHI &nbsp; / &nbsp; HISTORICAL SIMULATION</small>
-<h1>Winter dispatch</h1>
-<p>Explore 18 simulated calls near 11 general shelters in Delhi.</p></div>
-<label class="night">Report night <select id="night" disabled></select></label></div>
-<div class="console">
-<section id="canvas" aria-label="Map of simulated placements">
-<div id="map"></div>
-<div class="legend"><span>◆ Shelter</span><span>● Call</span><span>● Waiting</span></div>
-<button id="fit" title="Fit all calls" aria-label="Fit all calls">⌖</button>
-</section>
-<aside>
-<small>PLACEMENTS</small>
-<div class="score" aria-live="polite"><b id="total">—</b><span id="delta">Loading…</span></div>
-<div class="strategy"><button id="near" aria-pressed="true">Nearest first</button><button id="flow" aria-pressed="false">Optimized</button></div>
-<p id="explain"></p>
-<hr>
-<label for="site"><small>INSPECT SHELTER</small></label>
-<select id="site" disabled></select>
-<div id="details"></div>
-<button id="toggle" disabled>Simulate closure</button>
-<button id="restore" disabled>Reset scenario</button>
-</aside>
-</div>
-<p id="notice" role="status"></p>
-<details><summary>Sources and simulation rules</summary>
-<p>Nightly occupancy and capacity from the <a href="https://delhishelterboard.in/occupancy-report/">DUSIB occupancy report</a>, matched by code and name to the <a href="https://delhishelterboard.in/occupancy-report/index-ag2.php">shelter directory</a>. We use the capacity in the occupancy report. The 11 markers represent approximate neighborhoods. They are unsuitable for navigation.</p>
-<p>For this stress test each 26 places of reported spare capacity contribute one simulated slot, capped at two per site. Missing or over-capacity reports contribute zero. Each call can reach sites within 1.6 km straight-line distance. Lines show proposed assignments, not road routes. No actual beds are reserved.</p></details>
-</div>
-<div id="lab" hidden>
-<div class="intro"><div><small>DELHI &nbsp; / &nbsp; SIMULATION 01</small>
-<h1>Three calls, three beds</h1>
-<p>Only one shelter has step-free access. Can everyone get a place?</p></div>
-<button id="switch" disabled>Optimize placements <span>↗</span></button></div>
-<section class="board">
-<div class="top"><b id="mode">Nearest first</b><span id="count" aria-live="polite"></span></div>
-<div class="graph">
-<div><small>RESCUE REQUESTS</small><div id="left"></div></div>
-<svg id="connections" viewBox="0 0 400 300" preserveAspectRatio="none" aria-hidden="true"></svg>
-<div><small>SHELTER SPACES</small><div id="right"></div></div>
-</div>
-<div id="note" aria-live="polite">Loading scenario…</div>
-</section>
-<section class="race"><div><small>CONCURRENCY TEST</small><h2>Two vans, one last bed</h2>
-<p id="result" aria-live="polite">Send two claims at once. Only one van should get the reservation.</p></div>
-<button id="race" disabled>Run race <span>→</span></button></section>
-</div><footer>Research simulator · No live availability or dispatch</footer>
-</main></body></html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>RAEN — Delhi shelter dispatch</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="/vendor/maplibre-gl.css" />
+    <link rel="stylesheet" href="/city.css" />
+    <script defer src="/vendor/maplibre-gl.js"></script>
+    <script defer src="/city.js"></script>
+  </head>
+  <body>
+    <header>
+      <div class="brand">
+        <svg width="34" height="32" viewBox="0 0 34 32" aria-hidden="true">
+          <path fill="#ff6334" d="M1 15 17 1l16 14v15H21V18h-8v12H1z" />
+          <path fill="white" d="m13 18 4-4 4 4v12h-8z" /></svg
+        >RAEN
+      </div>
+      <div class="identity">
+        Night shelter dispatch<span>Delhi · Training simulation</span>
+      </div>
+      <nav aria-label="Workspaces">
+        <button data-view="dispatch">Dispatch</button>
+        <button data-view="teams">Field teams</button>
+        <button data-view="shelters">Shelter desk</button>
+        <button data-view="log">Activity</button>
+      </nav>
+      <button id="guide">How it works</button>
+    </header>
+    <main>
+      <section id="panel">
+        <div id="story"><h1>Opening the shift…</h1></div>
+      </section>
+      <section id="stage" aria-label="Delhi shelter map">
+        <div id="map"></div>
+        <div id="chooser">
+          <button id="before">Nearest bed</button
+          ><button id="after">RAEN plan</button>
+        </div>
+        <button id="extent">All calls</button>
+        <div id="mapnote"></div>
+        <div id="key">
+          <span><i></i>Pickup</span><span><i></i>Shelter</span
+          ><span id="links">Proposed assignments</span>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <button id="setup">
+        16 Dec 2026 &nbsp; · &nbsp; Restart or change night
+      </button>
+      <span id="disclaimer"
+        >Simulated calls and beds · Approximate locations · No live
+        dispatch</span
+      >
+      <span id="sync">Connecting…</span>
+    </footer>
+    <div id="message" role="status" hidden></div>
+    <dialog id="about">
+      <form method="dialog"><button aria-label="Close">×</button></form>
+      <h2>Why a nearby bed can be the wrong choice</h2>
+      <p>
+        Delhi’s winter rescue teams take people to night shelters. If two teams
+        plan around the same bed, one may have to search again. RAEN lets a
+        dispatcher check all pending calls together and hold beds before teams
+        leave.
+      </p>
+      <h3>Try a shift with two windows</h3>
+      <ol>
+        <li>
+          Compare <b>Nearest bed</b> with <b>RAEN plan</b>. The planner fits as
+          many calls as possible, then limits changes to existing plans and
+          minimizes total distance.
+        </li>
+        <li>
+          Hold the beds. Open
+          <a href="/#teams" target="_blank">Field teams in another tab</a> and
+          start a trip. A team that leaves within ten minutes keeps its place
+          until check-in or release.
+        </li>
+        <li>
+          At the shelter desk, check in an arrival or close a shelter to new
+          requests. Watch the activity log update across windows.
+        </li>
+      </ol>
+      <h3>What is real?</h3>
+      <p>
+        We matched 196 records from the
+        <a href="https://delhishelterboard.in/occupancy-report/"
+          >Delhi shelter board’s occupancy reports</a
+        >
+        and
+        <a href="https://delhishelterboard.in/occupancy-report/index-ag2.php"
+          >directory</a
+        >. The replay uses 11 general shelters from 10–16 December 2026.
+      </p>
+      <p>
+        For this exercise, every 26 unused places in a report create one
+        simulated bed, up to two per shelter. Unknown or excess occupancy gives
+        zero. This scaling creates scarcity for testing. Approximated distances
+        are straight lines capped at 1.6 km. Moving markers illustrate progress
+        only.
+      </p>
+      <p>
+        All desks share one practice shift. No real requests, reservations,
+        vehicle tracking or directions.
+        <a href="/lab.html">Explore the algorithm and race test</a>.
+      </p>
+    </dialog>
+    <dialog id="settings">
+      <form method="dialog"><button aria-label="Close">×</button></form>
+      <h2>Start a new shift</h2>
+      <p>
+        This clears the practice calls you added, reservations, closures and log
+        for all connected desks.
+      </p>
+      <label
+        >Occupancy report night
+        <select id="night"></select></label
+      ><button id="reset" class="primary">Restart simulation</button>
+    </dialog>
+  </body>
+</html>

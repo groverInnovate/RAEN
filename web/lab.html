@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>RAEN · Dispatch simulator</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="/style.css" />
+    <link rel="stylesheet" href="/vendor/maplibre-gl.css" />
+
+    <script defer src="/vendor/maplibre-gl.js"></script>
+
+    <script defer src="/app.js"></script>
+  </head>
+  <body>
+    <header>
+      <div class="wrap bar">
+        <strong
+          ><svg
+            width="36"
+            height="34"
+            viewBox="0 0 36 34"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="5"
+          >
+            <path d="M2 20L18 4l16 16M7 30l11-11 11 11" />
+          </svg>
+          RAEN</strong
+        >
+        <span class="tag">Winter rescue</span><a href="/">Back to dispatch</a
+        ><span class="status" id="status">Connecting…</span>
+      </div>
+    </header>
+    <main class="wrap">
+      <div id="lab">
+        <div class="intro">
+          <div>
+            <small>DELHI &nbsp; / &nbsp; SIMULATION 01</small>
+            <h1>Three calls, three beds</h1>
+            <p>
+              Only one shelter has step-free access. Can everyone get a place?
+            </p>
+          </div>
+          <button id="switch" disabled>
+            Optimize placements <span>↗</span>
+          </button>
+        </div>
+        <section class="board">
+          <div class="top">
+            <b id="mode">Nearest first</b
+            ><span id="count" aria-live="polite"></span>
+          </div>
+          <div class="graph">
+            <div>
+              <small>RESCUE REQUESTS</small>
+              <div id="left"></div>
+            </div>
+            <svg
+              id="connections"
+              viewBox="0 0 400 300"
+              preserveAspectRatio="none"
+              aria-hidden="true"
+            ></svg>
+            <div>
+              <small>SHELTER SPACES</small>
+              <div id="right"></div>
+            </div>
+          </div>
+          <div id="note" aria-live="polite">Loading scenario…</div>
+        </section>
+        <section class="race">
+          <div>
+            <small>CONCURRENCY TEST</small>
+            <h2>Two vans, one last bed</h2>
+            <p id="result" aria-live="polite">
+              Send two claims at once. Only one van should get the reservation.
+            </p>
+          </div>
+          <button id="race" disabled>Run race <span>→</span></button>
+        </section>
+      </div>
+      <footer>Research simulator · No live availability or dispatch</footer>
+    </main>
+  </body>
+</html>
