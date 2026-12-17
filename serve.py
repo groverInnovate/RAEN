@@ -78,7 +78,8 @@ def build():
         target = (ROOT / path).resolve()
         if (
             not target.is_relative_to(ROOT)
-            or target.suffix not in {".css", ".js", ".html", ".pbf", ".txt", ".woff2", ".png"}
+            or target.suffix
+            not in {".css", ".js", ".html", ".pbf", ".txt", ".woff2", ".png"}
             or not target.is_file()
         ):
             raise web.HTTPNotFound()

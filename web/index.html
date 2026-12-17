@@ -8,26 +8,238 @@
     <link rel="stylesheet" href="/vendor/maplibre-gl.css" />
     <link rel="stylesheet" href="/city.css" />
     <script defer src="/vendor/maplibre-gl.js"></script>
+    <link rel="stylesheet" href="/tour.css" />
+    <script defer src="/vendor/gsap.min.js"></script>
+    <script defer src="/tour.js"></script>
     <script defer src="/city.js"></script>
   </head>
   <body>
+    <dialog id="tour" aria-labelledby="sceneTitle">
+      <div class="film">
+        <div class="screen" aria-hidden="true">
+          <img
+            id="street"
+            class="illustration"
+            src="/art/outreach.png"
+            alt=""
+          />
+          <img id="inside" class="illustration" src="/art/shelter.png" alt="" />
+          <div id="schematic">
+            <svg
+              viewBox="0 0 560 470"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <defs>
+                <g id="hall">
+                  <path
+                    d="M-48 32v-57l48-23 48 23v57Z"
+                    fill="#245664"
+                    stroke="#69a5aa"
+                    stroke-width="2"
+                  />
+                  <path d="M-55-23 0-50 55-23v10L0-38l-55 25Z" fill="#e19b60" />
+                  <path
+                    d="M-11 32v-33h22v33M-38-1h16v19h-16zm60 0h16v19H22z"
+                    fill="#ffd286"
+                  />
+                  <path
+                    d="M-30 0v18M30 0v18M-38 8h16M22 8h16"
+                    stroke="#775941"
+                    stroke-width="2"
+                  />
+                  <path d="M-58 33H58" stroke="#85b3b2" stroke-width="3" />
+                </g>
+                <g id="person">
+                  <circle
+                    r="42"
+                    fill="#1c444d"
+                    stroke="#84b1b3"
+                    stroke-width="2"
+                  />
+                  <clipPath id="portrait"><circle r="41" /></clipPath>
+                  <g clip-path="url(#portrait)">
+                    <path
+                      d="M-37 42Q-37 21-13 13L8 12Q28 13 38 45"
+                      fill="currentColor"
+                    />
+                    <path fill="#c47747" d="M-11 0h19v22h-19Z" />
+                    <path
+                      fill="#f6af70"
+                      d="M-16-8Q-14-29 14-17l2 12 4 7-5 2Q15 20 3 15L-9 8l-6-6Z"
+                    />
+                    <path fill="#733821" d="M-10-6Q-6 16 6 16l-15-5-5-13Z" />
+                    <path
+                      fill="#231d1b"
+                      d="M-13-7q1 12 5 12l-1-10M6 6l7-2 4 3-6-1-4 2M5-6l7-1 1 2H5Z"
+                    />
+                    <circle cx="10" cy="-2" r="1.45" fill="#231d1b" />
+                    <path d="M-13-1Q-21-8-17 0q1 6 6 4" fill="#d88b51" />
+                    <path
+                      d="M-19-9Q-20-32-3-32q16-2 20 19Z"
+                      fill="currentColor"
+                    />
+                    <path d="M-20-12 16-17l3 8-39 5Z" fill="#142632" />
+                    <path
+                      d="M-20-10 16-15"
+                      stroke="#f6cd97"
+                      stroke-width="1.8"
+                      stroke-dasharray="2 2"
+                    />
+                    <path d="M-21 10 17 18 9 27-9 29Z" fill="#132b36" />
+                    <path
+                      d="M-24 15 16 31M-27 18 17 37M-20 32 20 23"
+                      stroke="#ffd999"
+                      stroke-width="2"
+                    />
+                  </g>
+                </g>
+              </defs>
+              <g stroke="#77a7ae" opacity=".14" stroke-width="1.7">
+                <path
+                  d="M20 100 160 20 224 122 145 166 220 290 330 222 416 385 350 425 311 343 204 412 70 200 190 130M298 0 365 129 504 48M12 376 487 95 546 211 439 272 340 66M363 237 410 202 524 405 433 452 250 104 394 20M46 160 184 380 110 420M300 444 266 381M386 312 506 236M275 251 300 301M178 211 306 127"
+                />
+              </g>
+              <g
+                font-family="Space, sans-serif"
+                text-anchor="middle"
+                fill="#edf6f1"
+                font-weight="600"
+                font-size="22"
+              >
+                <use href="#person" color="#63a89e" x="95" y="108" />
+                <use href="#person" color="#e36b31" x="95" y="330" />
+                <text x="95" y="177">Call 9</text>
+                <text x="95" y="399">Call 17</text>
+                <use href="#hall" x="445" y="108" />
+                <use href="#hall" x="445" y="330" />
+                <text x="445" y="177">Fatehpuri</text>
+                <text x="445" y="399">Ajmeri Gate</text>
+              </g>
+              <g
+                id="possibilities"
+                stroke="#9dbbc1"
+                stroke-dasharray="7 7"
+                stroke-width="3"
+              >
+                <path
+                  d="M142 108H373 M142 330H373 M142 109 C256 109 245 330 372 330"
+                />
+              </g>
+              <g stroke-width="5" stroke-linecap="round">
+                <path
+                  id="firstPath"
+                  d="M142 109 C256 109 245 330 372 330"
+                  stroke="#ffb362"
+                />
+                <path id="altPath" d="M142 108 H373" stroke="#73e3be" />
+                <path id="lastPath" d="M142 330 H373" stroke="#73e3be" />
+              </g>
+              <g
+                font-size="18"
+                text-anchor="middle"
+                font-family="Manrope, sans-serif"
+                font-weight="700"
+              >
+                <text id="high" x="445" y="207" fill="#73e3be"></text>
+                <text id="low" x="445" y="429" fill="#ffbd83"></text>
+                <text id="lonely" x="95" y="429" fill="#ff9b68">
+                  Waiting outside
+                </text>
+                <text id="extra" x="255" y="87" fill="#73e3be">+98 m</text>
+              </g>
+            </svg>
+          </div>
+        </div>
+        <div class="filmTop">
+          <div class="brand"></div>
+          <button id="skip">
+            Skip demo <span aria-hidden="true">↗</span>
+          </button>
+        </div>
+        <div class="script">
+          <div id="scriptCopy" aria-live="polite">
+            <div class="cue" id="cue"></div>
+            <h1 id="sceneTitle"></h1>
+            <p id="line"></p>
+          </div>
+          <div id="decide" hidden>
+            <button data-choice="9">Call 9</button
+            ><button data-choice="17">Call 17</button>
+          </div>
+          <div id="filmActions">
+            <button id="prev" aria-label="Previous scene">←</button
+            ><button id="next">Inside a shelter</button>
+          </div>
+        </div>
+        <div class="filmFoot">
+          <div id="progress" aria-label="Tour scenes"></div>
+          <button id="facts">Delhi’s night shelters <span>ⓘ</span></button>
+        </div>
+      </div>
+    </dialog>
+    <dialog id="context">
+      <form method="dialog"><button aria-label="Close">×</button></form>
+      <h2>Delhi’s night shelters</h2>
+      <p>
+        People without a place to stay can rest indoors on bedding, get blankets
+        and use drinking water and toilets. A “bed” in RAEN means space for one
+        person, often on a mat.
+      </p>
+      <p>
+        Delhi’s shelter board lists about 197 year-round shelters with room for
+        7,092 people in its 2026–27 winter plan. These include permanent
+        buildings and portable cabins. The plan also calls for temporary tents.
+      </p>
+      <p>
+        Outreach teams help people sleeping outside reach a shelter. A nightly
+        occupancy report tells a dispatcher how full a shelter was. It cannot
+        guarantee a place when a team arrives.
+      </p>
+      <p>
+        RAEN is a simulation of how teams could share reservations. The two
+        calls are fictional. On 16 December 2026, the Delhi Gate report listed
+        66 occupants for 50 places. That historical figure illustrates pressure
+        at one location, not a citywide shortage.
+      </p>
+      <a
+        href="https://delhishelterboard.in/main/wp-content/uploads/2026/11/D-636-Winter-Action-Plan-2026-27.pdf#page=3"
+        target="_blank"
+        rel="noopener"
+        >Delhi’s winter action plan ↗</a
+      ><br /><a
+        href="https://delhishelterboard.in/occupancy-report/"
+        target="_blank"
+        rel="noopener"
+        >Shelter occupancy reports ↗</a
+      >
+    </dialog>
+
     <header>
       <div class="brand">
-        <svg width="34" height="32" viewBox="0 0 34 32" aria-hidden="true">
-          <path fill="#ff6334" d="M1 15 17 1l16 14v15H21V18h-8v12H1z" />
-          <path fill="white" d="m13 18 4-4 4 4v12h-8z" /></svg
+        <svg
+          viewBox="0 0 40 40"
+          width="37"
+          height="37"
+          fill="none"
+          aria-hidden="true"
+        >
+          <path
+            d="M3 33V17L20 5l17 12v16M11 33V21l9-6 9 6v12"
+            stroke="currentColor"
+            stroke-width="4"
+          />
+          <circle cx="20" cy="29" r="3.8" fill="currentColor" /></svg
         >RAEN
       </div>
-      <div class="identity">
-        Night shelter dispatch<span>Delhi · Training simulation</span>
-      </div>
+      <div class="identity">Shelter dispatch<span>Delhi simulation</span></div>
       <nav aria-label="Workspaces">
         <button data-view="dispatch">Dispatch</button>
         <button data-view="teams">Field teams</button>
         <button data-view="shelters">Shelter desk</button>
         <button data-view="log">Activity</button>
       </nav>
-      <button id="guide">How it works</button>
+      <button id="replayTour">▷ &nbsp; Replay demo</button>
     </header>
     <main>
       <section id="panel">
@@ -51,10 +263,7 @@
       <button id="setup">
         16 Dec 2026 &nbsp; · &nbsp; Restart or change night
       </button>
-      <span id="disclaimer"
-        >Simulated calls and beds · Approximate locations · No live
-        dispatch</span
-      >
+      <button id="guide">Simulation details &amp; sources</button>
       <span id="sync">Connecting…</span>
     </footer>
     <div id="message" role="status" hidden></div>

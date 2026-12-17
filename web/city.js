@@ -46,32 +46,32 @@
       {
         id: "base",
         type: "background",
-        paint: { "background-color": "#e8e6df" },
+        paint: { "background-color": "#132831" },
       },
-      layer("landcover", "fill", { "fill-color": "#cbdcca" }),
-      layer("park", "fill", { "fill-color": "#cbdcca" }),
-      layer("water", "fill", { "fill-color": "#a6ccdf" }),
+      layer("landcover", "fill", { "fill-color": "#183b39" }),
+      layer("park", "fill", { "fill-color": "#183b39" }),
+      layer("water", "fill", { "fill-color": "#15435b" }),
       layer("transportation", "line", {
-        "line-color": "#faf9f6",
+        "line-color": "#213943",
         "line-width": 2,
       }),
       layer(
         "transportation-major",
         "line",
-        { "line-color": "#ffffff", "line-width": 5 },
+        { "line-color": "#32515c", "line-width": 5 },
         ["in", "class", "primary", "trunk", "motorway", "secondary"],
       ),
       layer(
         "transportation-rail",
         "line",
-        { "line-color": "#c3bfb7", "line-width": 1, "line-dasharray": [2, 3] },
+        { "line-color": "#3a5159", "line-width": 1, "line-dasharray": [2, 3] },
         ["==", "class", "rail"],
       ),
       {
         id: "border",
         type: "line",
         source: "replay",
-        paint: { "line-width": 8, "line-color": "white" },
+        paint: { "line-width": 8, "line-color": "#10212a" },
       },
       {
         id: "links",
@@ -124,7 +124,7 @@
   }
   function row(i, detail) {
     const j = s.optimal[i];
-    return `<button class="row" data-call="${i}"><i class="number ${j === null ? "hot" : ""}">${id(i)}</i><span><b>Call ${i + 1} · ${target(j)}</b><small>${detail}</small></span><b>›</b></button>`;
+    return `<button class="row" data-call="${i}"><i class="number ${j === null ? "hot" : ""}">${id(i)}</i><span><b>Call ${i + 1} · ${target(j)}</b><small>${detail}</small></span><b>→</b></button>`;
   }
   function dispatchDesk() {
     const n = s.calls.length,
@@ -156,7 +156,7 @@
         (b === 1 ? "needs" : "need") +
         " a bed.";
       body =
-        "No more placements fit within 1.6 km with the current capacity. Check the shelter desk for closures or arrange help beyond this area.";
+        "No more beds within 1.6 km. Check closures or seek help farther out.";
     } else if (free) {
       title = "Every call has a match.";
       body =
@@ -181,32 +181,43 @@
     ) {
       const i = found[0],
         j = moved[0];
-      body = `Call ${i + 1} has no bed within 1.6 km under the nearest-first plan. Moving Call ${j + 1} to ${target(s.optimal[j])} frees a bed at ${target(s.optimal[i])} before either team leaves.`;
+      title = before
+        ? `Call ${i + 1} is left outside.`
+        : `A bed for Call ${i + 1}.`;
+      body = before
+        ? `Call ${j + 1} takes the last spot at ${target(s.optimal[i])}. The other open shelter is too far for Call ${i + 1}.`
+        : `Move Call ${j + 1} to ${target(s.optimal[j])} so Call ${i + 1} can use the last spot at ${target(s.optimal[i])}.`;
     }
-    let html = heading("Delhi · " + n + " calls for shelter", title, body, !a);
+    let html = heading(
+      "Delhi · " + n + " calls for shelter",
+      title,
+      body,
+      before ? !a : !b,
+    );
     if (found.length) {
       const f = found[0];
       const nearby = s.sites
         .map((l, j) => [l, j])
         .filter(([, j]) => s.costs[f][j] != null);
-      html += `<details class="why"><summary>Why is Call ${f + 1} waiting?</summary>
+      html += `<details class="why"><summary>Why this change?</summary>
       <p>Only ${nearby.length} shelters are in range. Here’s where the nearest-first plan runs out of beds.</p>
       ${nearby.map(([l, j]) => `<div class="row"><b>${l.label}</b><small>${s.closed.includes(l.code) ? "Closed" : !l.slots ? (l.occupied === null ? "Missing report" : l.occupied >= l.capacity ? `${l.occupied} reported for ${l.capacity} places` : "No simulated beds") : `${s.greedy.filter((x) => x === j).length} of ${l.slots} beds assigned`}</small></div>`).join("")}
       <p>We scale reported spare capacity to create a shortage for this exercise. Distances are straight lines.</p></details>`;
-      html += '<div class="summary"><h3>What changes</h3>';
+      if (before) return html + button("suggest", "Show RAEN plan", "primary");
+      html += '<div class="summary">';
       for (const i of moved) {
         const from = s.greedy[i],
           to = s.optimal[i];
         const diff = s.costs[i][to] - s.costs[i][from];
         html += row(
           i,
-          `Move from ${target(from)} to ${target(to)}. ${Math.abs(diff)} m ${diff >= 0 ? "farther" : "closer"}.`,
+          `From ${target(from)} · ${Math.abs(diff)} m ${diff >= 0 ? "farther" : "closer"}.`,
         );
       }
       for (const i of found)
         html += row(
           i,
-          `Use the freed bed, ${s.costs[i][s.optimal[i]]} m from pickup.`,
+          `Previously waiting · ${s.costs[i][s.optimal[i]]} m away`,
         );
       html += `<div class="pair total"><span>Calls with a bed</span><span>${n - a} → ${n - b} of ${n}</span></div></div>`;
     }
@@ -216,10 +227,9 @@
           "reserve",
           "Hold " + countText(free, "bed") + " for 10 minutes",
           "primary",
-        ) +
-        "<small>Each team has ten minutes to start its trip. Unclaimed beds then reopen.</small>";
+        ) + "<small>Unused holds expire automatically.</small>";
     else if (booked) html += button("field", "Open field teams", "primary");
-    html += `<div class="buttons">${button("all", overview ? "Show key calls" : "Review all " + n + " calls")}${button("add", adding ? "Cancel pickup" : "+ Add pickup")}</div>`;
+    html += `<div class="buttons">${button("all", overview ? "Show key calls" : "All " + n + " calls")}${button("add", adding ? "Cancel pickup" : "+ Add pickup")}</div>`;
     if (overview || b || !free)
       html += indices()
         .filter((i) => overview || s.optimal[i] === null || !free)
@@ -308,7 +318,7 @@
       heading(
         "Shared shift",
         "Activity",
-        "Changes made by dispatch, teams and shelter staff appear here in Indian Standard Time.",
+        "Shift log · Indian Standard Time",
         true,
       ) +
       (s.events.length
@@ -324,14 +334,14 @@
   }
   function render() {
     if (!s) return;
+    if (!changed().length) before = false;
     if (selected >= s.calls.length) selected = 16;
     document
       .querySelectorAll("[data-view]")
       .forEach((b) => b.setAttribute("aria-current", view === b.dataset.view));
     el("story").innerHTML =
       { dispatch: dispatchDesk, teams, shelters, log }[view]() + "</div>";
-    el("setup").textContent =
-      shortDate(s.dates[s.night]) + "  ·  Restart or change night";
+    el("setup").textContent = shortDate(s.dates[s.night]) + "  ·  Change shift";
     if (!el("settings").open)
       el("night").replaceChildren(
         ...s.dates.map(
@@ -404,6 +414,7 @@
         "/updates",
     );
     socket.onopen = () => {
+      el("sync").classList.add("online");
       el("sync").textContent = "Desks connected";
       request();
     };
@@ -411,6 +422,7 @@
       if (!s || Number(e.data) > s.revision) request();
     };
     socket.onclose = () => {
+      el("sync").classList.remove("online");
       el("sync").textContent = "Reconnecting…";
       setTimeout(connect, 4500);
     };
@@ -518,7 +530,7 @@
       const to = s.sites[j].point;
       features.push({
         type: "Feature",
-        properties: { color: before ? "#617083" : "#154da7" },
+        properties: { color: before ? "#ffab6c" : "#73e3be" },
         geometry: { type: "LineString", coordinates: [from, to] },
       });
       if (b?.status === "travel") {
@@ -638,6 +650,10 @@
       return;
     }
     if (!act) return;
+    if (act === "suggest") {
+      before = false;
+      render();
+    }
     if (act === "back") navigate("dispatch");
     if (act === "field") navigate("teams");
     if (act === "desk") {
@@ -672,11 +688,11 @@
   };
   el("before").onclick = () => {
     before = true;
-    draw();
+    render();
   };
   el("after").onclick = () => {
     before = false;
-    draw();
+    render();
   };
   el("extent").onclick = () => {
     if (s) {
