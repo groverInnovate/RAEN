@@ -2,7 +2,11 @@
 
 A winter shelter dispatch simulator for Delhi. A dispatcher can give a nearby bed to the first team that calls and leave the next team with nowhere to go. RAEN checks pending requests together, shows who would have to move, and lets the dispatcher reserve the plan before anyone sets out.
 
-![Dispatch screen comparing Call 9 and Call 17](docs/dispatch.png)
+![An outreach worker talking with a man in Old Delhi](docs/intro.png)
+
+The four-scene opening follows an outreach worker into a shelter, then asks you to assign the last spot at Ajmeri Gate. Both choices show their consequences. The tour does not read or change bookings. Use **Skip demo** to go straight to the shared shift, **Replay demo** to start over, or the arrow keys to step through the story.
+
+[Delhi’s winter action plan](https://delhishelterboard.in/main/wp-content/uploads/2026/11/D-636-Winter-Action-Plan-2026-27.pdf#page=3) provides the citywide context. The exercise uses fictional calls and a fixed example based on the 16 December scenario. The shared shift may have changed during the tour.
 
 **Training use only.** Historical occupancy, synthetic calls and illustrative locations. No live availability, verified accessibility data or real dispatches. Do not enter personal information.
 
@@ -19,7 +23,9 @@ Open [the simulator](http://127.0.0.1:8787). Stop the server with Ctrl+C. No AWS
 
 ## City replay
 
-1. Open the [dispatcher](http://127.0.0.1:8787/) and [field teams](http://127.0.0.1:8787/#teams) in separate windows. Use the footer to restart on 16 December if a previous run is saved.
+![Dispatch screen comparing Call 9 and Call 17](docs/dispatch.png)
+
+1. Open the [dispatcher](http://127.0.0.1:8787/#dispatch) and [field teams](http://127.0.0.1:8787/#teams) in separate windows. Use the footer to restart on 16 December if a previous run is saved.
 2. Compare **Nearest bed** and **RAEN plan**. Call 17 has no place under the first plan. Sending Call 9 another 98 metres to Fatehpuri frees a bed at Ajmeri Gate. All 18 calls now have a proposed destination.
 3. Hold all 18 beds. Start Call 17’s trip in the second window. Open **Shelter desk** at Ajmeri Gate in the first window and check in Call 17. The team sees the update automatically.
 4. Try a closure at another shelter, add a pickup on the map, or inspect **Activity**. Restart clears the shared simulation for every tab.
@@ -74,5 +80,7 @@ The template covers HTTP endpoints only. WebSocket broadcasts and background exp
 Validate the workflow with outreach staff. Ask how they confirm a bed, how long they can hold it and who handles a cancelled trip. Verify entrance locations and eligibility with local partners before considering field use.
 
 ## Credits
+
+Original narrative illustrations generated with OpenAI ImageGen. Manrope and Space Grotesk use the SIL Open Font License, with copies in web/vendor. GSAP 3.13.0 uses the [GSAP standard license](https://gsap.com/standard-license/). Animation respects reduced motion preferences.
 
 Uses aiohttp, NetworkX, boto3, Moto, pytest and Ruff. See pyproject.toml and uv.lock. Development assistance from OpenAI Codex. Include AI tool disclosures in the hackathon writeup.
