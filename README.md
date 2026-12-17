@@ -1,6 +1,10 @@
 # RAEN
 
-A winter shelter dispatch simulator for Delhi. It combines historical occupancy with synthetic demand. No live availability, verified accessibility data or real dispatches. Do not enter personal information.
+A winter shelter dispatch simulator for Delhi. A dispatcher can give a nearby bed to the first team that calls and leave the next team with nowhere to go. RAEN checks pending requests together, shows who would have to move, and lets the dispatcher reserve the plan before anyone sets out.
+
+![Dispatch screen comparing Call 9 and Call 17](docs/dispatch.png)
+
+**Training use only.** Historical occupancy, synthetic calls and illustrative locations. No live availability, verified accessibility data or real dispatches. Do not enter personal information.
 
 ## Run locally
 
@@ -15,7 +19,20 @@ Open [the simulator](http://127.0.0.1:8787). Stop the server with Ctrl+C. No AWS
 
 ## City replay
 
-Start on 16 December. Switch from **Nearest first** (17 of 18) to **Optimized** (18 of 18). Close Yamuna Bazar to test reassignment under reduced capacity. Click a call to see its assignment. Inspect any marker or choose a shelter from the list. Switch report nights or reset to the starting state.
+1. Open the [dispatcher](http://127.0.0.1:8787/) and [field teams](http://127.0.0.1:8787/#teams) in separate windows. Use the footer to restart on 16 December if a previous run is saved.
+2. Compare **Nearest bed** and **RAEN plan**. Call 17 has no place under the first plan. Sending Call 9 another 98 metres to Fatehpuri frees a bed at Ajmeri Gate. All 18 calls now have a proposed destination.
+3. Hold all 18 beds. Start Call 17’s trip in the second window. Open **Shelter desk** at Ajmeri Gate in the first window and check in Call 17. The team sees the update automatically.
+4. Try a closure at another shelter, add a pickup on the map, or inspect **Activity**. Restart clears the shared simulation for every tab.
+
+### How a shift works
+
+The planner respects active holds, trips and check-ins. It maximizes placements, then minimizes changes to nearest-first matches, then minimizes total straight-line metres. Each changed destination costs more than the largest possible distance saving across the entire shift.
+
+GET /api/shift reads the current plan. POST /api/shift requires the revision shown to the operator. The server recomputes the proposed reservations and commits all changes with a single conditional write. A stale request receives HTTP 409 and the latest snapshot. SQLite is used locally. The AWS path uses a consistent DynamoDB read and conditional PutItem. The entire bounded practice shift occupies one item, with at most 30 calls and 40 recent events. A larger deployment would need partitioning, conflict handling across shifts, and durable auditing.
+
+The local server broadcasts revisions over /updates. Each tab fetches the new state. A background task checks for expired holds every two seconds. Reads and writes also enforce expiry. Starting a trip protects the place until release or check-in. Vehicle motion is illustrative. The desks are different views with shared privileges, not authenticated user roles.
+
+### Data and assumptions
 
 The [DUSIB report](https://delhishelterboard.in/occupancy-report/) covers 10–16 December 2026 in this snapshot. We matched 196 records by code and name with the [district directory](https://delhishelterboard.in/occupancy-report/index-ag2.php) on 17 December. The map uses 11 general shelters and hand-placed neighborhood anchors. The report's capacity field can differ from revised directory capacity. Neither establishes real availability. The data contains no contact fields.
 
@@ -42,7 +59,7 @@ Tests include 80 tiny graphs checked against exhaustive enumeration, 64 concurre
 
 ## AWS path
 
-[template.yaml](template.yaml) defines an HTTP API, Python Lambda and DynamoDB table. The function needs PutItem only. Use AWS SAM CLI for validation and packaging when available.
+[template.yaml](template.yaml) defines an HTTP API, Python Lambda and DynamoDB table. The function uses GetItem and PutItem. Use AWS SAM CLI for validation and packaging when available.
 
 ```sh
 uv export --no-dev --frozen --no-hashes --no-emit-project --no-header --output-file backend/requirements.txt
@@ -50,12 +67,12 @@ sam validate --lint
 sam build
 ```
 
-The template covers the API only. The browser expects same-origin /api routes. Before internet exposure add authentication, rate limits and a same-origin web distribution. No deployment is needed for local development.
+The template covers HTTP endpoints only. WebSocket broadcasts and background expiry checks run locally. The browser expects same-origin /api routes. Before internet exposure add authentication, rate limits and a same-origin web distribution. No deployment is needed for local development.
 
 ## Next milestone
 
-Introduce a versioned shelter inventory and atomically validate and reserve an approved plan. Recompute on a stale version. Keep confirmed assignments fixed. Verify entrance locations and eligibility with local partners before considering field use.
+Validate the workflow with outreach staff. Ask how they confirm a bed, how long they can hold it and who handles a cancelled trip. Verify entrance locations and eligibility with local partners before considering field use.
 
 ## Credits
 
-Uses NetworkX, boto3, Moto, pytest and Ruff. See pyproject.toml and uv.lock. Development assistance from OpenAI Codex. Include AI tool disclosures in the hackathon writeup.
+Uses aiohttp, NetworkX, boto3, Moto, pytest and Ruff. See pyproject.toml and uv.lock. Development assistance from OpenAI Codex. Include AI tool disclosures in the hackathon writeup.
