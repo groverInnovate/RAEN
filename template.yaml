@@ -1,0 +1,51 @@
+AWSTemplateFormatVersion: '2010-09-09'
+Transform: AWS::Serverless-2016-10-31
+Resources:
+  Claims:
+    Type: AWS::DynamoDB::Table
+    Properties:
+      BillingMode: PAY_PER_REQUEST
+      AttributeDefinitions:
+        - AttributeName: roundId
+          AttributeType: S
+      KeySchema:
+        - AttributeName: roundId
+          KeyType: HASH
+      TimeToLiveSpecification:
+        AttributeName: expires
+        Enabled: true
+  Api:
+    Type: AWS::Serverless::Function
+    Properties:
+      CodeUri: backend/
+      Handler: raen.api.handler
+      Runtime: python3.12
+      Timeout: 10
+      MemorySize: 512
+      Policies:
+        - Statement:
+            - Effect: Allow
+              Action: dynamodb:PutItem
+              Resource: !GetAtt Claims.Arn
+      Environment:
+        Variables:
+          RAEN_TABLE: !Ref Claims
+      Events:
+        Scenario:
+          Type: HttpApi
+          Properties:
+            Path: /api/scenario
+            Method: GET
+        Replay:
+          Type: HttpApi
+          Properties:
+            Path: /api/replay
+            Method: POST
+        Claim:
+          Type: HttpApi
+          Properties:
+            Path: /api/claim
+            Method: POST
+Outputs:
+  ApiUrl:
+    Value: !Sub "https://${ServerlessHttpApi}.execute-api.${AWS::Region}.amazonaws.com"

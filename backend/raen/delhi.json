@@ -1,0 +1,2953 @@
+{
+  "dates": [
+    "2026-12-10",
+    "2026-12-11",
+    "2026-12-12",
+    "2026-12-13",
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16"
+  ],
+  "shelters": [
+    {
+      "code": 1,
+      "name": "Delhi Gate (GF)-Handicapped, (FF & SF)-Children Drug Rehabilitation Centre",
+      "category": "Drug addicts",
+      "capacity": 150,
+      "nights": [
+        67,
+        null,
+        66,
+        68,
+        67,
+        null,
+        67
+      ]
+    },
+    {
+      "code": 2,
+      "name": "Katra Maula Bux, Roshanara Road.",
+      "category": "General",
+      "capacity": 310,
+      "nights": [
+        35,
+        35,
+        35,
+        35,
+        36,
+        39,
+        37
+      ]
+    },
+    {
+      "code": 3,
+      "name": "Kabool Nagar Shahdra",
+      "category": "General",
+      "capacity": 60,
+      "nights": [
+        17,
+        15,
+        15,
+        15,
+        15,
+        15,
+        15
+      ]
+    },
+    {
+      "code": 4,
+      "name": "Sarai Pipal Thala, 1st Floor, Adarsh Nagar",
+      "category": "General",
+      "capacity": 200,
+      "nights": [
+        44,
+        43,
+        44,
+        43,
+        43,
+        42,
+        43
+      ]
+    },
+    {
+      "code": 5,
+      "name": "Shahzada Bagh",
+      "category": "General",
+      "capacity": 220,
+      "nights": [
+        34,
+        32,
+        34,
+        38,
+        35,
+        36,
+        35
+      ]
+    },
+    {
+      "code": 6,
+      "name": "S.P. Mukharjee Market",
+      "category": "General",
+      "capacity": 70,
+      "nights": [
+        18,
+        18,
+        17,
+        17,
+        18,
+        18,
+        18
+      ]
+    },
+    {
+      "code": 7,
+      "name": "Lahori Gate",
+      "category": "General",
+      "capacity": 350,
+      "nights": [
+        120,
+        121,
+        118,
+        121,
+        123,
+        121,
+        121
+      ]
+    },
+    {
+      "code": 8,
+      "name": "Raja Garden-08",
+      "category": "General",
+      "capacity": 130,
+      "nights": [
+        29,
+        30,
+        29,
+        29,
+        29,
+        29,
+        29
+      ]
+    },
+    {
+      "code": 9,
+      "name": "R - Block Mangolpuri.",
+      "category": "General",
+      "capacity": 190,
+      "nights": [
+        37,
+        37,
+        35,
+        37,
+        36,
+        36,
+        37
+      ]
+    },
+    {
+      "code": 10,
+      "name": "Nizamuddin Basti near Hazrat Nizamuddin Dargah (F.F.)",
+      "category": "Women",
+      "capacity": 300,
+      "nights": [
+        null,
+        null,
+        null,
+        100,
+        95,
+        96,
+        95
+      ]
+    },
+    {
+      "code": 11,
+      "name": "Fatehpuri Old Delhi Railway Station",
+      "category": "General",
+      "capacity": 450,
+      "nights": [
+        320,
+        315,
+        312,
+        312,
+        319,
+        319,
+        319
+      ]
+    },
+    {
+      "code": 13,
+      "name": "Prop. NO. 10615, Jhandewalan Road",
+      "category": "General",
+      "capacity": 90,
+      "nights": [
+        19,
+        19,
+        19,
+        19,
+        18,
+        20,
+        18
+      ]
+    },
+    {
+      "code": 14,
+      "name": "Property No. 10788-89, Jhandewalan, Road",
+      "category": "General",
+      "capacity": 70,
+      "nights": [
+        21,
+        18,
+        20,
+        20,
+        20,
+        21,
+        21
+      ]
+    },
+    {
+      "code": 15,
+      "name": "Prop. No. 6108, Gali Ravi Dass",
+      "category": "General",
+      "capacity": 100,
+      "nights": [
+        7,
+        5,
+        7,
+        7,
+        7,
+        7,
+        7
+      ]
+    },
+    {
+      "code": 16,
+      "name": "Gali Tel Mill, Nabi Karim",
+      "category": "General",
+      "capacity": 80,
+      "nights": [
+        9,
+        9,
+        9,
+        10,
+        9,
+        9,
+        9
+      ]
+    },
+    {
+      "code": 18,
+      "name": "Community Hall, Regharpura, Karol Bagh (Ladies Shelter)",
+      "category": "Women",
+      "capacity": 110,
+      "nights": [
+        12,
+        13,
+        12,
+        14,
+        17,
+        16,
+        13
+      ]
+    },
+    {
+      "code": 20,
+      "name": "Kabir Basti Malka Ganj.",
+      "category": "General",
+      "capacity": 110,
+      "nights": [
+        21,
+        21,
+        21,
+        19,
+        19,
+        20,
+        20
+      ]
+    },
+    {
+      "code": 21,
+      "name": "Ist Floor community Hall Sarai Phoosh",
+      "category": "General",
+      "capacity": 60,
+      "nights": [
+        13,
+        11,
+        12,
+        12,
+        12,
+        13,
+        11
+      ]
+    },
+    {
+      "code": 22,
+      "name": "Phool Mandi Building, Mori Gate",
+      "category": "General",
+      "capacity": 250,
+      "nights": [
+        24,
+        23,
+        25,
+        23,
+        23,
+        24,
+        24
+      ]
+    },
+    {
+      "code": 23,
+      "name": "759/1 Chabi Ganj Community center",
+      "category": "General",
+      "capacity": 280,
+      "nights": [
+        11,
+        12,
+        11,
+        11,
+        11,
+        11,
+        11
+      ]
+    },
+    {
+      "code": 24,
+      "name": "Kotla Mubarakpur, Ground Floor, De-addiction (Men)",
+      "category": "General",
+      "capacity": 80,
+      "nights": [
+        32,
+        30,
+        30,
+        31,
+        30,
+        30,
+        null
+      ]
+    },
+    {
+      "code": 25,
+      "name": "At Property No.1546-51/VIII.( Gali Borian, Ajmere Gate)",
+      "category": "General",
+      "capacity": 120,
+      "nights": [
+        15,
+        17,
+        18,
+        16,
+        16,
+        18,
+        17
+      ]
+    },
+    {
+      "code": 26,
+      "name": "Community Center Hanuman Mandir Yamuna Bazar (First Floor)",
+      "category": "Women",
+      "capacity": 210,
+      "nights": [
+        15,
+        12,
+        14,
+        15,
+        16,
+        18,
+        12
+      ]
+    },
+    {
+      "code": 27,
+      "name": "Ganda Nallah (1st Floor) MCD Community Center, Kashmire Gate",
+      "category": "General",
+      "capacity": 100,
+      "nights": [
+        13,
+        11,
+        11,
+        11,
+        12,
+        11,
+        12
+      ]
+    },
+    {
+      "code": 28,
+      "name": "Commercial Building, Motia Khan",
+      "category": "General",
+      "capacity": 540,
+      "nights": [
+        10,
+        9,
+        9,
+        9,
+        10,
+        10,
+        10
+      ]
+    },
+    {
+      "code": 29,
+      "name": "Chamelian Road, 6562/XIV",
+      "category": "General",
+      "capacity": 60,
+      "nights": [
+        16,
+        16,
+        16,
+        16,
+        17,
+        16,
+        18
+      ]
+    },
+    {
+      "code": 30,
+      "name": "Property No. 9090/XV, Gali No.2, Multani Dhanda, Pahar Ganj.",
+      "category": "General",
+      "capacity": 30,
+      "nights": [
+        9,
+        10,
+        10,
+        9,
+        10,
+        9,
+        9
+      ]
+    },
+    {
+      "code": 32,
+      "name": "9386-87/XV, Pahar Ganj",
+      "category": "General",
+      "capacity": 50,
+      "nights": [
+        12,
+        9,
+        12,
+        12,
+        12,
+        12,
+        12
+      ]
+    },
+    {
+      "code": 34,
+      "name": "L-Block, Pratap Nagar, Near Shastri Nagar",
+      "category": "General",
+      "capacity": 220,
+      "nights": [
+        26,
+        27,
+        25,
+        28,
+        27,
+        27,
+        27
+      ]
+    },
+    {
+      "code": 35,
+      "name": "Kharian Mohalla, Roshanara Road.",
+      "category": "Women",
+      "capacity": 210,
+      "nights": [
+        18,
+        19,
+        19,
+        21,
+        21,
+        19,
+        22
+      ]
+    },
+    {
+      "code": 36,
+      "name": "Kilokari Village near circle office, Ring Road",
+      "category": "Families",
+      "capacity": 90,
+      "nights": [
+        64,
+        64,
+        63,
+        63,
+        64,
+        65,
+        64
+      ]
+    },
+    {
+      "code": 37,
+      "name": "Tank Road, Bapa Nagar, Karol Bagh.",
+      "category": "General",
+      "capacity": 50,
+      "nights": [
+        11,
+        11,
+        10,
+        10,
+        10,
+        11,
+        10
+      ]
+    },
+    {
+      "code": 38,
+      "name": "A-Block Motia Khan",
+      "category": "General",
+      "capacity": 30,
+      "nights": [
+        17,
+        18,
+        17,
+        19,
+        18,
+        19,
+        19
+      ]
+    },
+    {
+      "code": 39,
+      "name": "Padam Nagar",
+      "category": "General",
+      "capacity": 20,
+      "nights": [
+        12,
+        12,
+        12,
+        12,
+        11,
+        12,
+        12
+      ]
+    },
+    {
+      "code": 41,
+      "name": "Sector-3, PH-I, Dwarka",
+      "category": "General",
+      "capacity": 70,
+      "nights": [
+        20,
+        20,
+        20,
+        19,
+        20,
+        20,
+        20
+      ]
+    },
+    {
+      "code": 42,
+      "name": "Sector-3, PH-II, Dwarka",
+      "category": "Women",
+      "capacity": 70,
+      "nights": [
+        8,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7
+      ]
+    },
+    {
+      "code": 43,
+      "name": "Sector-1, Dwarka",
+      "category": "General",
+      "capacity": 70,
+      "nights": [
+        26,
+        25,
+        14,
+        26,
+        26,
+        26,
+        26
+      ]
+    },
+    {
+      "code": 45,
+      "name": "Bawana Relocation Scheme Block E Bawana.",
+      "category": "General",
+      "capacity": 70,
+      "nights": [
+        41,
+        42,
+        41,
+        42,
+        42,
+        40,
+        40
+      ]
+    },
+    {
+      "code": 46,
+      "name": "Rohini Sector-26, Rohini",
+      "category": "General",
+      "capacity": 70,
+      "nights": [
+        26,
+        26,
+        26,
+        26,
+        27,
+        25,
+        26
+      ]
+    },
+    {
+      "code": 48,
+      "name": "Site & Services Plots at HMP Khayala",
+      "category": "General",
+      "capacity": 50,
+      "nights": [
+        13,
+        15,
+        14,
+        14,
+        15,
+        14,
+        14
+      ]
+    },
+    {
+      "code": 49,
+      "name": "At open air theater Community Hall at 2541-51/VIII, Gali Lajpat, Shankar Gali.",
+      "category": "General",
+      "capacity": 130,
+      "nights": [
+        65,
+        65,
+        64,
+        64,
+        65,
+        64,
+        64
+      ]
+    },
+    {
+      "code": 50,
+      "name": "Kasturba Nagar Shahdara Near Cremation Ground",
+      "category": "General",
+      "capacity": 110,
+      "nights": [
+        27,
+        27,
+        27,
+        27,
+        27,
+        27,
+        27
+      ]
+    },
+    {
+      "code": 51,
+      "name": "At property No.2819/VIII, Turkman Gate, Gali Shanker",
+      "category": "Women",
+      "capacity": 20,
+      "nights": [
+        12,
+        10,
+        11,
+        12,
+        11,
+        11,
+        12
+      ]
+    },
+    {
+      "code": 53,
+      "name": "At property No.797/VIII, Kundewalan.",
+      "category": "General",
+      "capacity": 40,
+      "nights": [
+        21,
+        22,
+        23,
+        24,
+        24,
+        24,
+        24
+      ]
+    },
+    {
+      "code": 54,
+      "name": "3329-30/XI., Delhi Gate",
+      "category": "General",
+      "capacity": 50,
+      "nights": [
+        67,
+        65,
+        63,
+        64,
+        67,
+        66,
+        66
+      ]
+    },
+    {
+      "code": 55,
+      "name": "Block-III Dakshinpuri, (F.F.) Near Thana Amedkar Road (Drug addicts)",
+      "category": "Drug addicts",
+      "capacity": 110,
+      "nights": [
+        null,
+        null,
+        null,
+        33,
+        33,
+        33,
+        33
+      ]
+    },
+    {
+      "code": 56,
+      "name": "At Ist floor property no.1675/VIII, Himmat Garh.",
+      "category": "General",
+      "capacity": 20,
+      "nights": [
+        14,
+        12,
+        14,
+        15,
+        15,
+        10,
+        14
+      ]
+    },
+    {
+      "code": 58,
+      "name": "811/1 Kashmere Gate",
+      "category": "Children",
+      "capacity": 20,
+      "nights": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "code": 59,
+      "name": "Aruna colony Majnu ka Tilla Community Hall",
+      "category": "General",
+      "capacity": 100,
+      "nights": [
+        23,
+        24,
+        23,
+        22,
+        23,
+        24,
+        24
+      ]
+    },
+    {
+      "code": 62,
+      "name": "Sunlight Colony-I, Community Hall",
+      "category": "General",
+      "capacity": 90,
+      "nights": [
+        16,
+        17,
+        15,
+        15,
+        14,
+        15,
+        15
+      ]
+    },
+    {
+      "code": 63,
+      "name": "Community Hall Kalkaji",
+      "category": "General",
+      "capacity": 80,
+      "nights": [
+        19,
+        21,
+        20,
+        17,
+        20,
+        20,
+        18
+      ]
+    },
+    {
+      "code": 64,
+      "name": "F-Block, New Seemapuri",
+      "category": "General",
+      "capacity": 50,
+      "nights": [
+        11,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10
+      ]
+    },
+    {
+      "code": 65,
+      "name": "Kotla Mubrakpur, First Floor (Drug addicts)",
+      "category": "Drug addicts",
+      "capacity": 80,
+      "nights": [
+        65,
+        37,
+        41,
+        53,
+        70,
+        56,
+        null
+      ]
+    },
+    {
+      "code": 66,
+      "name": "Hall No. 4, Fatehpuri",
+      "category": "General",
+      "capacity": 150,
+      "nights": [
+        125,
+        123,
+        129,
+        127,
+        128,
+        127,
+        127
+      ]
+    },
+    {
+      "code": 67,
+      "name": "Night Shelter Bldg. Extn at R Block Mangolpuri",
+      "category": "General",
+      "capacity": 150,
+      "nights": [
+        34,
+        33,
+        33,
+        33,
+        33,
+        33,
+        33
+      ]
+    },
+    {
+      "code": 68,
+      "name": "Azad Pur BVK",
+      "category": "General",
+      "capacity": 70,
+      "nights": [
+        16,
+        16,
+        16,
+        19,
+        19,
+        15,
+        17
+      ]
+    },
+    {
+      "code": 69,
+      "name": "Trilokpuri BVK Block 31 mear Gas Godwn",
+      "category": "General",
+      "capacity": 40,
+      "nights": [
+        10,
+        12,
+        11,
+        12,
+        10,
+        12,
+        null
+      ]
+    },
+    {
+      "code": 70,
+      "name": "Seelampur BVK, Kabari Market.",
+      "category": "General",
+      "capacity": 80,
+      "nights": [
+        27,
+        28,
+        27,
+        27,
+        28,
+        27,
+        27
+      ]
+    },
+    {
+      "code": 71,
+      "name": "Vishwas Nagar BVK Sanjay Amar Colony",
+      "category": "General",
+      "capacity": 40,
+      "nights": [
+        13,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11
+      ]
+    },
+    {
+      "code": 72,
+      "name": "BVK D-4 Block Sultanpuri.",
+      "category": "General",
+      "capacity": 30,
+      "nights": [
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11
+      ]
+    },
+    {
+      "code": 74,
+      "name": "BVK Goyala Diary, Near Dwarka",
+      "category": "General",
+      "capacity": 50,
+      "nights": [
+        15,
+        15,
+        14,
+        15,
+        15,
+        15,
+        15
+      ]
+    },
+    {
+      "code": 75,
+      "name": "Khazan Basti Maya Puri",
+      "category": "General",
+      "capacity": 80,
+      "nights": [
+        14,
+        14,
+        14,
+        14,
+        15,
+        15,
+        15
+      ]
+    },
+    {
+      "code": 76,
+      "name": "BVK (Ist Floor) Water Tank No.2 Udyog Nagar, Peeragarhi",
+      "category": "Children",
+      "capacity": 90,
+      "nights": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "code": 77,
+      "name": "Gokalpuri",
+      "category": "General",
+      "capacity": 50,
+      "nights": [
+        11,
+        12,
+        11,
+        12,
+        12,
+        12,
+        12
+      ]
+    },
+    {
+      "code": 78,
+      "name": "Sarai Pipal Thala, 2nd Floor (Shifted from Parcel House, Adarsh Nagar)",
+      "category": "Children",
+      "capacity": 200,
+      "nights": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "code": 89,
+      "name": "Mori Gate- BVK",
+      "category": "Children",
+      "capacity": 50,
+      "nights": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "code": 176,
+      "name": "Plot No.1 and 2 Asaf Ali Road near Police Bhawan",
+      "category": "Disabled Person",
+      "capacity": 290,
+      "nights": [
+        80,
+        71,
+        70,
+        75,
+        80,
+        71,
+        60
+      ]
+    },
+    {
+      "code": 177,
+      "name": "Priyadarshnay Colony Yamuna Bazar",
+      "category": "General",
+      "capacity": 60,
+      "nights": [
+        12,
+        12,
+        12,
+        12,
+        14,
+        10,
+        12
+      ]
+    },
+    {
+      "code": 179,
+      "name": "Rohini Avantika Sector 1 Ground Floor",
+      "category": "General",
+      "capacity": 50,
+      "nights": [
+        32,
+        32,
+        32,
+        33,
+        32,
+        33,
+        32
+      ]
+    },
+    {
+      "code": 180,
+      "name": "BVK Raghubir Nagar (F Block Ext. Khayala near G.G.S. Hospital)",
+      "category": "General",
+      "capacity": 70,
+      "nights": [
+        14,
+        14,
+        15,
+        14,
+        15,
+        14,
+        15
+      ]
+    },
+    {
+      "code": 181,
+      "name": "A- Block JJR Colony Sultanpuri",
+      "category": "Families",
+      "capacity": 120,
+      "nights": [
+        64,
+        64,
+        64,
+        65,
+        64,
+        62,
+        62
+      ]
+    },
+    {
+      "code": 182,
+      "name": "Community Hall at A, B & C Block Mangolpuri",
+      "category": "General",
+      "capacity": 100,
+      "nights": [
+        33,
+        33,
+        34,
+        34,
+        33,
+        33,
+        34
+      ]
+    },
+    {
+      "code": 183,
+      "name": "Community Hall at P-1 Block Sultanpuri",
+      "category": "General",
+      "capacity": 25,
+      "nights": [
+        32,
+        26,
+        25,
+        26,
+        26,
+        26,
+        25
+      ]
+    },
+    {
+      "code": 192,
+      "name": "IFC, Pocket C, Ghazipur",
+      "category": "General",
+      "capacity": 160,
+      "nights": [
+        42,
+        40,
+        43,
+        40,
+        40,
+        24,
+        null
+      ]
+    },
+    {
+      "code": 193,
+      "name": "Sector-22 Rohini Ground Floor",
+      "category": "General",
+      "capacity": 50,
+      "nights": [
+        25,
+        26,
+        25,
+        27,
+        26,
+        26,
+        25
+      ]
+    },
+    {
+      "code": 19,
+      "name": "Nand Nagari",
+      "category": "General",
+      "capacity": 120,
+      "nights": [
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20
+      ]
+    },
+    {
+      "code": 80,
+      "name": "GTB chowk Near GTB Hospital",
+      "category": "General",
+      "capacity": 50,
+      "nights": [
+        17,
+        17,
+        17,
+        17,
+        17,
+        16,
+        17
+      ]
+    },
+    {
+      "code": 81,
+      "name": "Majnu ka Tilla",
+      "category": "General",
+      "capacity": 50,
+      "nights": [
+        8,
+        7,
+        7,
+        8,
+        9,
+        8,
+        8
+      ]
+    },
+    {
+      "code": 83,
+      "name": "At Himmat Garh, Ram Leela Ground.",
+      "category": "General",
+      "capacity": 50,
+      "nights": [
+        15,
+        14,
+        15,
+        15,
+        15,
+        15,
+        15
+      ]
+    },
+    {
+      "code": 84,
+      "name": "Bangla Sahib for Male",
+      "category": "General",
+      "capacity": 50,
+      "nights": [
+        36,
+        null,
+        36,
+        39,
+        36,
+        null,
+        39
+      ]
+    },
+    {
+      "code": 85,
+      "name": "Bangla Sahib-1",
+      "category": "Women",
+      "capacity": 50,
+      "nights": [
+        35,
+        null,
+        33,
+        34,
+        35,
+        null,
+        36
+      ]
+    },
+    {
+      "code": 86,
+      "name": "Lodhi Road near Indian Social Institute",
+      "category": "Women",
+      "capacity": 50,
+      "nights": [
+        15,
+        15,
+        16,
+        16,
+        15,
+        16,
+        null
+      ]
+    },
+    {
+      "code": 88,
+      "name": "Nehru Place, Opposite MTNL exchange",
+      "category": "General",
+      "capacity": 50,
+      "nights": [
+        15,
+        15,
+        15,
+        15,
+        15,
+        15,
+        15
+      ]
+    },
+    {
+      "code": 90,
+      "name": "District Centre, Behind Hilton Hotel, Janak puri",
+      "category": "General",
+      "capacity": 50,
+      "nights": [
+        18,
+        20,
+        20,
+        19,
+        20,
+        20,
+        20
+      ]
+    },
+    {
+      "code": 91,
+      "name": "Safdarjung Near Safdarjang Airport Flyover",
+      "category": "Families",
+      "capacity": 50,
+      "nights": [
+        null,
+        null,
+        null,
+        30,
+        30,
+        32,
+        32
+      ]
+    },
+    {
+      "code": 92,
+      "name": "Sabzi Mandi Tilak Nagar TNS 1",
+      "category": "General",
+      "capacity": 50,
+      "nights": [
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20
+      ]
+    },
+    {
+      "code": 93,
+      "name": "Hari Nagar, Beri Wala Bagh",
+      "category": "General",
+      "capacity": 50,
+      "nights": [
+        16,
+        15,
+        16,
+        15,
+        16,
+        16,
+        16
+      ]
+    },
+    {
+      "code": 94,
+      "name": "Munirka near Masjid Sec.- 4, R. K. Puram (Ladies)",
+      "category": "Women",
+      "capacity": 50,
+      "nights": [
+        10,
+        10,
+        9,
+        12,
+        15,
+        16,
+        null
+      ]
+    },
+    {
+      "code": 95,
+      "name": "Shakarpur (Laxmi Nagar) Near Railway flyover, Akshardham",
+      "category": "General",
+      "capacity": 50,
+      "nights": [
+        17,
+        16,
+        17,
+        16,
+        16,
+        16,
+        null
+      ]
+    },
+    {
+      "code": 96,
+      "name": "Mansarover Park-1, Lal Bagh",
+      "category": "General",
+      "capacity": 50,
+      "nights": [
+        17,
+        17,
+        17,
+        17,
+        17,
+        15,
+        17
+      ]
+    },
+    {
+      "code": 98,
+      "name": "Yamuna Bazar Old Bridge",
+      "category": "General",
+      "capacity": 50,
+      "nights": [
+        24,
+        22,
+        24,
+        24,
+        25,
+        24,
+        24
+      ]
+    },
+    {
+      "code": 99,
+      "name": "Jama Masjid-1",
+      "category": "Women",
+      "capacity": 50,
+      "nights": [
+        25,
+        22,
+        24,
+        25,
+        25,
+        23,
+        24
+      ]
+    },
+    {
+      "code": 101,
+      "name": "Jama Masjid (ii) Male",
+      "category": "General",
+      "capacity": 50,
+      "nights": [
+        22,
+        24,
+        25,
+        25,
+        25,
+        25,
+        30
+      ]
+    },
+    {
+      "code": 104,
+      "name": "Gurudwara Bangla Sahib",
+      "category": "General",
+      "capacity": 50,
+      "nights": [
+        37,
+        null,
+        32,
+        35,
+        37,
+        null,
+        36
+      ]
+    },
+    {
+      "code": 106,
+      "name": "Hayaat Hotel, R.K. Puram opp. Fire Station",
+      "category": "General",
+      "capacity": 50,
+      "nights": [
+        13,
+        12,
+        10,
+        10,
+        10,
+        11,
+        null
+      ]
+    },
+    {
+      "code": 107,
+      "name": "Okhla Modi Mill behind TATA Indicom",
+      "category": "General",
+      "capacity": 50,
+      "nights": [
+        null,
+        null,
+        null,
+        17,
+        18,
+        19,
+        20
+      ]
+    },
+    {
+      "code": 108,
+      "name": "Kela Godown, Azadpur opp Fortis hospital Shalimar Bagh",
+      "category": "General",
+      "capacity": 50,
+      "nights": [
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20
+      ]
+    },
+    {
+      "code": 110,
+      "name": "Nilothi Extension near fish market, Near Dwarka",
+      "category": "General",
+      "capacity": 50,
+      "nights": [
+        19,
+        19,
+        20,
+        19,
+        20,
+        19,
+        20
+      ]
+    },
+    {
+      "code": 111,
+      "name": "Chilla Goan dist Centre, Hilton Hotel (Mayur Vihar)",
+      "category": "General",
+      "capacity": 50,
+      "nights": [
+        20,
+        21,
+        20,
+        20,
+        21,
+        20,
+        null
+      ]
+    },
+    {
+      "code": 112,
+      "name": "Nasirpur, Near Dwarka",
+      "category": "General",
+      "capacity": 50,
+      "nights": [
+        16,
+        16,
+        16,
+        15,
+        16,
+        16,
+        16
+      ]
+    },
+    {
+      "code": 113,
+      "name": "Jama Masjid ( iii ) Family",
+      "category": "Families",
+      "capacity": 50,
+      "nights": [
+        24,
+        23,
+        27,
+        25,
+        25,
+        26,
+        26
+      ]
+    },
+    {
+      "code": 114,
+      "name": "Jama Masjid-IV",
+      "category": "Families",
+      "capacity": 50,
+      "nights": [
+        16,
+        16,
+        17,
+        16,
+        15,
+        16,
+        15
+      ]
+    },
+    {
+      "code": 116,
+      "name": "Hanuman Mandir Yamuna Bazar",
+      "category": "General",
+      "capacity": 50,
+      "nights": [
+        14,
+        14,
+        14,
+        15,
+        15,
+        14,
+        14
+      ]
+    },
+    {
+      "code": 117,
+      "name": "Raza Bazar, Bangla Sahib",
+      "category": "Families",
+      "capacity": 50,
+      "nights": [
+        37,
+        null,
+        31,
+        36,
+        36,
+        null,
+        34
+      ]
+    },
+    {
+      "code": 118,
+      "name": "Nangli Khadar, Near Ramchirtr Manas temple Near Mayur vihar",
+      "category": "General",
+      "capacity": 50,
+      "nights": [
+        19,
+        20,
+        19,
+        19,
+        20,
+        19,
+        null
+      ]
+    },
+    {
+      "code": 119,
+      "name": "Raja Garden-119",
+      "category": "Women",
+      "capacity": 50,
+      "nights": [
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10
+      ]
+    },
+    {
+      "code": 122,
+      "name": "Taimur Nagar, Okhla near Dhobi Ghat",
+      "category": "General",
+      "capacity": 50,
+      "nights": [
+        null,
+        null,
+        null,
+        29,
+        32,
+        26,
+        30
+      ]
+    },
+    {
+      "code": 125,
+      "name": "Mansrover Park-2, Lal Bagh",
+      "category": "Women",
+      "capacity": 50,
+      "nights": [
+        17,
+        17,
+        17,
+        17,
+        17,
+        17,
+        17
+      ]
+    },
+    {
+      "code": 127,
+      "name": "Kalkaji Mandir",
+      "category": "Women",
+      "capacity": 50,
+      "nights": [
+        15,
+        11,
+        11,
+        11,
+        11,
+        14,
+        13
+      ]
+    },
+    {
+      "code": 128,
+      "name": "Nehru Place 1, Metro Station",
+      "category": "General",
+      "capacity": 50,
+      "nights": [
+        50,
+        41,
+        45,
+        60,
+        60,
+        65,
+        65
+      ]
+    },
+    {
+      "code": 129,
+      "name": "Nehru Place 2, Metro Station",
+      "category": "General",
+      "capacity": 50,
+      "nights": [
+        16,
+        19,
+        20,
+        16,
+        18,
+        18,
+        18
+      ]
+    },
+    {
+      "code": 130,
+      "name": "Geeta Colony, Shamsan Ghat",
+      "category": "General",
+      "capacity": 50,
+      "nights": [
+        15,
+        15,
+        16,
+        17,
+        16,
+        15,
+        null
+      ]
+    },
+    {
+      "code": 131,
+      "name": "Akshardham Temple near Metro Station",
+      "category": "Families",
+      "capacity": 50,
+      "nights": [
+        12,
+        10,
+        12,
+        8,
+        8,
+        12,
+        null
+      ]
+    },
+    {
+      "code": 132,
+      "name": "Shastri Park (Red Light)",
+      "category": "General",
+      "capacity": 50,
+      "nights": [
+        17,
+        18,
+        17,
+        18,
+        17,
+        18,
+        18
+      ]
+    },
+    {
+      "code": 136,
+      "name": "Mori Gate Gole Chakar",
+      "category": "General",
+      "capacity": 50,
+      "nights": [
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12
+      ]
+    },
+    {
+      "code": 137,
+      "name": "Raja Garden -II Near Raja Garden Chowk, Opposite City Square Mall.",
+      "category": "Families",
+      "capacity": 50,
+      "nights": [
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14
+      ]
+    },
+    {
+      "code": 138,
+      "name": "Kali Mandir, Sector - 3 Rohini for Men",
+      "category": "General",
+      "capacity": 50,
+      "nights": [
+        17,
+        18,
+        16,
+        16,
+        15,
+        16,
+        17
+      ]
+    },
+    {
+      "code": 141,
+      "name": "Ram Lila Ground Nand Nagri",
+      "category": "General",
+      "capacity": 50,
+      "nights": [
+        18,
+        18,
+        18,
+        18,
+        18,
+        17,
+        18
+      ]
+    },
+    {
+      "code": 142,
+      "name": "Opp. Mayur Vihar metro station yamuna khadar",
+      "category": "General",
+      "capacity": 50,
+      "nights": [
+        38,
+        35,
+        38,
+        36,
+        36,
+        33,
+        null
+      ]
+    },
+    {
+      "code": 143,
+      "name": "Sector-12, Dwarka",
+      "category": "General",
+      "capacity": 50,
+      "nights": [
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20
+      ]
+    },
+    {
+      "code": 144,
+      "name": "Madipur Sajjan Park",
+      "category": "General",
+      "capacity": 50,
+      "nights": [
+        15,
+        15,
+        15,
+        14,
+        15,
+        15,
+        15
+      ]
+    },
+    {
+      "code": 145,
+      "name": "Ganesh Nagar near Mother Dairy, Laxmi Nagar",
+      "category": "General",
+      "capacity": 50,
+      "nights": [
+        18,
+        18,
+        18,
+        18,
+        17,
+        18,
+        null
+      ]
+    },
+    {
+      "code": 146,
+      "name": "Panchsheel Garden Shahdra",
+      "category": "General",
+      "capacity": 50,
+      "nights": [
+        18,
+        18,
+        18,
+        18,
+        18,
+        18,
+        18
+      ]
+    },
+    {
+      "code": 150,
+      "name": "Nangli Chilla Khadar Village, Near Mayur Vihar",
+      "category": "General",
+      "capacity": 50,
+      "nights": [
+        20,
+        21,
+        21,
+        20,
+        20,
+        21,
+        null
+      ]
+    },
+    {
+      "code": 160,
+      "name": "Jama Masjid",
+      "category": "General",
+      "capacity": 50,
+      "nights": [
+        13,
+        15,
+        16,
+        15,
+        16,
+        16,
+        15
+      ]
+    },
+    {
+      "code": 161,
+      "name": "Mori Gate Terminal - 1",
+      "category": "General",
+      "capacity": 70,
+      "nights": [
+        13,
+        12,
+        13,
+        13,
+        14,
+        14,
+        13
+      ]
+    },
+    {
+      "code": 175,
+      "name": "Sabzi Mandi Tilak Nagar TNS-2",
+      "category": "General",
+      "capacity": 70,
+      "nights": [
+        17,
+        17,
+        18,
+        17,
+        17,
+        17,
+        18
+      ]
+    },
+    {
+      "code": 201,
+      "name": "Shastri Park (Theka) Near Wine Soap",
+      "category": "General",
+      "capacity": 50,
+      "nights": [
+        17,
+        15,
+        18,
+        17,
+        18,
+        18,
+        18
+      ]
+    },
+    {
+      "code": 202,
+      "name": "Pushta Usmanpur Opp. Jag Pravesh Hospital (Women)",
+      "category": "Women",
+      "capacity": 50,
+      "nights": [
+        19,
+        18,
+        19,
+        20,
+        18,
+        19,
+        20
+      ]
+    },
+    {
+      "code": 203,
+      "name": "Pusta Usmanpur near DDA Park.",
+      "category": "General",
+      "capacity": 50,
+      "nights": [
+        19,
+        19,
+        18,
+        18,
+        19,
+        19,
+        20
+      ]
+    },
+    {
+      "code": 204,
+      "name": "Chand Cinema Kalyanvas",
+      "category": "General",
+      "capacity": 50,
+      "nights": [
+        20,
+        20,
+        20,
+        22,
+        20,
+        19,
+        null
+      ]
+    },
+    {
+      "code": 205,
+      "name": "Near DLF corner road no - 70 new seemapuri",
+      "category": "General",
+      "capacity": 50,
+      "nights": [
+        19,
+        18,
+        17,
+        17,
+        17,
+        18,
+        18
+      ]
+    },
+    {
+      "code": 206,
+      "name": "Kali Mandir, Sec-3, Rohini",
+      "category": "Women",
+      "capacity": 50,
+      "nights": [
+        18,
+        18,
+        18,
+        18,
+        18,
+        18,
+        18
+      ]
+    },
+    {
+      "code": 207,
+      "name": "At New Delhi Railway Station near LNJP.",
+      "category": "General",
+      "capacity": 50,
+      "nights": [
+        14,
+        12,
+        12,
+        14,
+        14,
+        14,
+        13
+      ]
+    },
+    {
+      "code": 209,
+      "name": "Jama Masjid-5",
+      "category": "Families",
+      "capacity": 50,
+      "nights": [
+        24,
+        23,
+        25,
+        24,
+        24,
+        24,
+        24
+      ]
+    },
+    {
+      "code": 210,
+      "name": "Mori Gate Terminal - 2",
+      "category": "General",
+      "capacity": 50,
+      "nights": [
+        12,
+        15,
+        14,
+        13,
+        13,
+        13,
+        14
+      ]
+    },
+    {
+      "code": 211,
+      "name": "Porta Cabin Idgah Telephone Exchange",
+      "category": "General",
+      "capacity": 50,
+      "nights": [
+        14,
+        12,
+        14,
+        14,
+        15,
+        14,
+        14
+      ]
+    },
+    {
+      "code": 212,
+      "name": "Near MAX Hospital Badli Mor",
+      "category": "General",
+      "capacity": 50,
+      "nights": [
+        11,
+        8,
+        12,
+        13,
+        9,
+        9,
+        9
+      ]
+    },
+    {
+      "code": 213,
+      "name": "Badarpur Border Near Toll Plaza",
+      "category": "General",
+      "capacity": 50,
+      "nights": [
+        null,
+        null,
+        null,
+        10,
+        11,
+        12,
+        15
+      ]
+    },
+    {
+      "code": 214,
+      "name": "Anand Vihar -1 (Male)",
+      "category": "General",
+      "capacity": 50,
+      "nights": [
+        18,
+        18,
+        18,
+        19,
+        18,
+        18,
+        19
+      ]
+    },
+    {
+      "code": 215,
+      "name": "Yamuna Bajar Near Hanuman Mandir",
+      "category": "General",
+      "capacity": 50,
+      "nights": [
+        12,
+        12,
+        12,
+        12,
+        12,
+        11,
+        12
+      ]
+    },
+    {
+      "code": 218,
+      "name": "Near Sai Baba Mandir Lodhi road",
+      "category": "Families",
+      "capacity": 50,
+      "nights": [
+        15,
+        14,
+        15,
+        15,
+        15,
+        14,
+        null
+      ]
+    },
+    {
+      "code": 220,
+      "name": "Munirka near Masjid Sec.- 4, R. K. Puram (Men)",
+      "category": "General",
+      "capacity": 50,
+      "nights": [
+        20,
+        23,
+        23,
+        22,
+        21,
+        21,
+        null
+      ]
+    },
+    {
+      "code": 221,
+      "name": "At Ram Lila Ground ( Himmat Garh).",
+      "category": "General",
+      "capacity": 50,
+      "nights": [
+        16,
+        14,
+        16,
+        14,
+        16,
+        17,
+        16
+      ]
+    },
+    {
+      "code": 222,
+      "name": "Sabzi Mandi Tilak Nagar TNS-3",
+      "category": "General",
+      "capacity": 50,
+      "nights": [
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10
+      ]
+    },
+    {
+      "code": 223,
+      "name": "Near Britainia Chowk",
+      "category": "General",
+      "capacity": 50,
+      "nights": [
+        10,
+        10,
+        10,
+        10,
+        12,
+        10,
+        12
+      ]
+    },
+    {
+      "code": 224,
+      "name": "Uttam Nagar East",
+      "category": "General",
+      "capacity": 50,
+      "nights": [
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12
+      ]
+    },
+    {
+      "code": 225,
+      "name": "Pusta Ushmanpur opp. Jag Pravesh Hospital",
+      "category": "General",
+      "capacity": 50,
+      "nights": [
+        18,
+        19,
+        19,
+        19,
+        19,
+        19,
+        18
+      ]
+    },
+    {
+      "code": 226,
+      "name": "Near Britainia Chowk",
+      "category": "Families",
+      "capacity": 70,
+      "nights": [
+        65,
+        67,
+        65,
+        67,
+        54,
+        56,
+        54
+      ]
+    },
+    {
+      "code": 228,
+      "name": "Behind Hanuman Mandir",
+      "category": "General",
+      "capacity": 50,
+      "nights": [
+        10,
+        7,
+        10,
+        11,
+        12,
+        10,
+        11
+      ]
+    },
+    {
+      "code": 229,
+      "name": "Sector-10, Dwarka",
+      "category": "General",
+      "capacity": 50,
+      "nights": [
+        16,
+        15,
+        16,
+        16,
+        15,
+        16,
+        16
+      ]
+    },
+    {
+      "code": 230,
+      "name": "Dhouli Piao, Vikaspuri",
+      "category": "General",
+      "capacity": 50,
+      "nights": [
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20
+      ]
+    },
+    {
+      "code": 233,
+      "name": "Bangla Sahib Gurudwara Site-5",
+      "category": "Families",
+      "capacity": 50,
+      "nights": [
+        35,
+        null,
+        36,
+        34,
+        37,
+        null,
+        36
+      ]
+    },
+    {
+      "code": 234,
+      "name": "Bangla Sahib Gurudwara Site-6",
+      "category": "Women",
+      "capacity": 50,
+      "nights": [
+        35,
+        null,
+        35,
+        35,
+        35,
+        null,
+        34
+      ]
+    },
+    {
+      "code": 236,
+      "name": "Sarai Kale Khan Near Bus Terminal Pota Cabin No. 2 (Parking Side)",
+      "category": "Families",
+      "capacity": 180,
+      "nights": [
+        null,
+        null,
+        null,
+        105,
+        104,
+        103,
+        103
+      ]
+    },
+    {
+      "code": 237,
+      "name": "Leprosy colony Siriniwaspuri (3 Nos Cabins)",
+      "category": "General",
+      "capacity": 50,
+      "nights": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        3,
+        3
+      ]
+    },
+    {
+      "code": 238,
+      "name": "Opp. Chattarpur Mandir (4 Nos Cabins)",
+      "category": "General",
+      "capacity": 50,
+      "nights": [
+        16,
+        16,
+        17,
+        16,
+        16,
+        16,
+        16
+      ]
+    },
+    {
+      "code": 242,
+      "name": "Anand Vihar -2 (Female)",
+      "category": "Women",
+      "capacity": 50,
+      "nights": [
+        18,
+        19,
+        19,
+        19,
+        20,
+        18,
+        19
+      ]
+    },
+    {
+      "code": 243,
+      "name": "Geeta Ghat-1 Yamuna Bank Near Monestory Ring Road",
+      "category": "Recovery Shelter",
+      "capacity": 210,
+      "nights": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "code": 244,
+      "name": "Geeta Ghat-2 Yamuna Bank Near Monestory Ring Road",
+      "category": "General",
+      "capacity": 210,
+      "nights": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "code": 246,
+      "name": "Jasola Opposite Church",
+      "category": "General",
+      "capacity": 50,
+      "nights": [
+        null,
+        null,
+        null,
+        28,
+        29,
+        28,
+        27
+      ]
+    },
+    {
+      "code": 248,
+      "name": "Sabzi Mandi Tilak Nagar TNS-4",
+      "category": "General",
+      "capacity": 70,
+      "nights": [
+        35,
+        35,
+        35,
+        35,
+        35,
+        35,
+        35
+      ]
+    },
+    {
+      "code": 249,
+      "name": "Sarai Kale Khan in Parking, Double Storey at Ground Floor (Recovery Shelter)",
+      "category": "Recovery Shelter",
+      "capacity": 50,
+      "nights": [
+        null,
+        null,
+        null,
+        19,
+        19,
+        19,
+        19
+      ]
+    },
+    {
+      "code": 251,
+      "name": "Sarai Kale Khan in Parking, Double Storey at 1st Floor",
+      "category": "General",
+      "capacity": 50,
+      "nights": [
+        null,
+        null,
+        null,
+        31,
+        35,
+        35,
+        36
+      ]
+    },
+    {
+      "code": 258,
+      "name": "Sector 9, Dwarka",
+      "category": "General",
+      "capacity": 50,
+      "nights": [
+        20,
+        20,
+        20,
+        22,
+        20,
+        20,
+        20
+      ]
+    },
+    {
+      "code": 701,
+      "name": "Dwarka Sector-3 Phase-III Ground Floor",
+      "category": "General",
+      "capacity": 150,
+      "nights": [
+        42,
+        42,
+        43,
+        42,
+        43,
+        45,
+        42
+      ]
+    },
+    {
+      "code": 702,
+      "name": "Dwarka Sector-3 Phase-III First Floor",
+      "category": "General",
+      "capacity": 150,
+      "nights": [
+        41,
+        41,
+        42,
+        41,
+        41,
+        42,
+        41
+      ]
+    },
+    {
+      "code": 703,
+      "name": "Geeta Colony First Floor",
+      "category": "General",
+      "capacity": 104,
+      "nights": [
+        42,
+        40,
+        39,
+        40,
+        37,
+        38,
+        null
+      ]
+    },
+    {
+      "code": 704,
+      "name": "Geeta Colony Second Floor",
+      "category": "General",
+      "capacity": 104,
+      "nights": [
+        45,
+        38,
+        37,
+        38,
+        35,
+        40,
+        null
+      ]
+    },
+    {
+      "code": 730,
+      "name": "Rohini Avantika Sector 1 First Floor",
+      "category": "General",
+      "capacity": 50,
+      "nights": [
+        31,
+        32,
+        33,
+        34,
+        31,
+        32,
+        33
+      ]
+    },
+    {
+      "code": 731,
+      "name": "Rohini Avantika Sector 1 Second Floor",
+      "category": "General",
+      "capacity": 50,
+      "nights": [
+        27,
+        28,
+        27,
+        28,
+        27,
+        27,
+        27
+      ]
+    },
+    {
+      "code": 732,
+      "name": "Rohini Avantika Sector 1 Third Floor",
+      "category": "General",
+      "capacity": 50,
+      "nights": [
+        21,
+        22,
+        22,
+        23,
+        22,
+        21,
+        20
+      ]
+    },
+    {
+      "code": 733,
+      "name": "Sector-22 Rohini First Floor",
+      "category": "General",
+      "capacity": 50,
+      "nights": [
+        26,
+        27,
+        28,
+        24,
+        26,
+        24,
+        25
+      ]
+    },
+    {
+      "code": 734,
+      "name": "Sector-22 Rohini Second Floor",
+      "category": "General",
+      "capacity": 50,
+      "nights": [
+        20,
+        24,
+        22,
+        19,
+        21,
+        20,
+        22
+      ]
+    },
+    {
+      "code": 735,
+      "name": "Sector-22 Rohini Third Floor",
+      "category": "General",
+      "capacity": 50,
+      "nights": [
+        14,
+        16,
+        15,
+        12,
+        13,
+        13,
+        13
+      ]
+    },
+    {
+      "code": 626,
+      "name": "Haj Manzil, Asaf Ali Road (Basement & Ground Floor).",
+      "category": "General",
+      "capacity": 230,
+      "nights": [
+        75,
+        74,
+        75,
+        73,
+        75,
+        75,
+        75
+      ]
+    },
+    {
+      "code": 628,
+      "name": "Community Hall at Parda Bagh (Ground Floor).",
+      "category": "General",
+      "capacity": 30,
+      "nights": [
+        47,
+        null,
+        47,
+        45,
+        47,
+        null,
+        46
+      ]
+    },
+    {
+      "code": 629,
+      "name": "Community Hall at 759/Ward-I, Chabi Ganj (1st & 2nd Floor).",
+      "category": "General",
+      "capacity": 100,
+      "nights": [
+        29,
+        28,
+        28,
+        29,
+        28,
+        27,
+        29
+      ]
+    },
+    {
+      "code": 630,
+      "name": "CFC at Phool Mandi (1st & 2nd Floor).",
+      "category": "General",
+      "capacity": 100,
+      "nights": [
+        13,
+        12,
+        13,
+        12,
+        12,
+        12,
+        13
+      ]
+    },
+    {
+      "code": 756,
+      "name": "Aruna colony Majnu ka Tilla First Floor",
+      "category": "General",
+      "capacity": 50,
+      "nights": [
+        13,
+        13,
+        16,
+        12,
+        12,
+        16,
+        11
+      ]
+    },
+    {
+      "code": 757,
+      "name": "A-Block Motia Khan First Floor",
+      "category": "General",
+      "capacity": 30,
+      "nights": [
+        16,
+        17,
+        17,
+        18,
+        18,
+        17,
+        17
+      ]
+    },
+    {
+      "code": 758,
+      "name": "Sarai Basti Ground Floor",
+      "category": "General",
+      "capacity": 40,
+      "nights": [
+        20,
+        9,
+        11,
+        10,
+        13,
+        12,
+        12
+      ]
+    },
+    {
+      "code": 831,
+      "name": "Subway at AIIMS Safdarjung",
+      "category": "General",
+      "capacity": 0,
+      "nights": [
+        null,
+        120,
+        null,
+        175,
+        210,
+        205,
+        230
+      ]
+    },
+    {
+      "code": 832,
+      "name": "Kidwai Nagar Community Hall NDMC",
+      "category": "General",
+      "capacity": 30,
+      "nights": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "code": 833,
+      "name": "Laxmi Bai Nagar Community Hall NDMC",
+      "category": "General",
+      "capacity": 50,
+      "nights": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "code": 834,
+      "name": "Moti Bagh Community Hall NDMC",
+      "category": "General",
+      "capacity": 80,
+      "nights": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "code": 835,
+      "name": "Mandir Marg Community Hall NDMC",
+      "category": "General",
+      "capacity": 30,
+      "nights": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "code": 836,
+      "name": "Kaka Nagar Community Hall NDMC",
+      "category": "General",
+      "capacity": 70,
+      "nights": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "code": 837,
+      "name": "Bapu Dham Community Hall NDMC",
+      "category": "General",
+      "capacity": 50,
+      "nights": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "code": 838,
+      "name": "Khan Market Community Hall NDMC",
+      "category": "General",
+      "capacity": 46,
+      "nights": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "code": 839,
+      "name": "Lodhi Road Community Hall NDMC",
+      "category": "General",
+      "capacity": 55,
+      "nights": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "code": 840,
+      "name": "Green Park Community Hall MCD",
+      "category": "General",
+      "capacity": 50,
+      "nights": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "code": 841,
+      "name": "Primary Co. Ed School Green Park School MCD",
+      "category": "General",
+      "capacity": 25,
+      "nights": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "code": 842,
+      "name": "Primary Co. Ed School Arjun Nagar School MCD",
+      "category": "General",
+      "capacity": 35,
+      "nights": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "code": 843,
+      "name": "Primary Co. Ed School Gautam Nagar School MCD",
+      "category": "General",
+      "capacity": 40,
+      "nights": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "code": 844,
+      "name": "Primary Co. Ed School Humayunpur School MCD",
+      "category": "General",
+      "capacity": 25,
+      "nights": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    }
+  ]
+}
